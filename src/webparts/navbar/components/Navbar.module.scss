@@ -1,0 +1,236 @@
+.hekaNav {
+  background: #08264e;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.08);
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  overflow: visible;
+}
+
+.navInner {
+  max-width: 1360px;
+  margin: 0 auto;
+  height: 96px;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  gap: 56px;
+  overflow: visible;
+}
+
+.brand svg {
+  height: 38px;
+  display: block;
+}
+
+.navMenu {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  overflow: visible !important;
+}
+
+/* Mantener estructura intacta */
+.navItem {
+  position: relative;
+  overflow: visible !important;
+}
+
+/* 🔥 Barra blanca animada debajo del item */
+.navLink {
+  color: #fff;
+  letter-spacing: .2px;
+  font-weight: 700;
+  height: 96px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 6px;
+  font-size: 16px !important;
+  cursor: pointer;
+  position: relative;
+}
+
+.navLink::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 22px; /* EXACTO, centrado vertical */
+  width: 0;
+  height: 3px;
+  background: #fff;
+  border-radius: 6px;
+  transform: translateX(-50%);
+  transition: width .25s ease;
+}
+
+/* 🔥 Activo = barra centrada */
+.active.navLink::after {
+  width: 24px;
+}
+
+/* ⬇⬇⬇ dropdown intacto + ancho navItem ⬇⬇⬇ */
+.navDropdown {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  width: max-content;          /* ← ahorita se alinea AL ITEM */
+  min-width: 140px;            /* tamaño mínimo bonito */
+  transform: translateX(-50%) translateY(8px);
+  background: rgba(255,255,255,0.95);
+  border-top: 1px solid rgba(0,0,0,0.08);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  color: #111;
+  opacity: 0;
+  pointer-events: none;
+  transition: .2s ease;
+  overflow: visible !important;
+  z-index: 999999;
+}
+
+/* visible */
+.navItem:hover .navDropdown,
+.navDropdown:hover {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateX(-50%) translateY(0);
+}
+
+.dropdownInner {
+  padding: 16px 24px;
+  overflow: visible !important;
+}
+
+.dropdownList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.dropdownList li {
+  display: block !important;
+}
+
+.dropLink {
+  display: block !important;
+  padding: 10px 0;
+  font-weight: 700;
+  color: #08264e;
+  text-decoration: none;
+}
+
+/* Mantener funcionalidad show */
+.show {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* ✔ Añadido SOLO esto porque faltaba */
+.noResults {
+  padding: 12px 0;
+  font-weight: 600;
+  color: #555;
+  text-align: center;
+}
+/* =========================
+   SEARCH — estilos faltantes
+   ========================= */
+
+.searchItem {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-left: auto; /* si quieres que ocupe la derecha */
+}
+
+/* icon wrapper (el svg) */
+.searchItem > div {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  cursor: pointer;
+}
+
+/* dropdown relativo al searchItem */
+.searchDropdown {
+  position: absolute;
+  top: calc(var(--nav-height, 96px) - 8px); /* queda justo debajo del nav */
+  right: 0;
+  width: 260px;
+  background: rgba(255,255,255,0.98);
+  border-radius: 6px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  padding: 10px;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(8px);
+  transition: opacity .18s ease, transform .18s ease;
+  z-index: 100000;
+}
+
+/* mostrar */
+.searchDropdown.show {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+/* campo input */
+.searchInput {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 4px;
+  border: 1px solid #dcdcdc;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+/* resultados */
+.searchResults {
+  margin-top: 8px;
+  max-height: 220px;
+  overflow-y: auto;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid rgba(0,0,0,0.04);
+}
+
+/* item de resultado (usa dropLink para estilos coherentes) */
+.searchResults li {
+  padding: 8px 6px;
+}
+
+.searchResults li a {
+  display: block;
+  color: #08264e;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 4px 6px;
+  border-radius: 4px;
+}
+
+.searchResults li a:hover,
+.searchResults li a:focus {
+  background: rgba(8,38,78,0.04);
+  outline: none;
+}
+
+/* primer item resaltado (cuando presionas Enter) */
+.searchResults li:first-child a {
+  /* no forzamos estilos, solo dejamos que destaque al :hover o focus */
+}
+
+/* mensaje sin resultados (ya lo añadiste, mejor ligero) */
+.noResults {
+  padding: 8px 6px;
+  color: #777;
+  font-size: 13px;
+  font-style: italic;
+  text-align: left;
+}
+

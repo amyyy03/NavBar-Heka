@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "navbar-heka-client-side-solution",
+    "id": "d0942307-67de-4030-9bbe-ebca4b0bf69d",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "navbar-heka description"
+      },
+      "longDescription": {
+        "default": "navbar-heka description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "navbar-heka Feature",
+        "description": "The feature that activates elements of the navbar-heka solution.",
+        "id": "879da5f8-1cc1-45cb-821c-44f173d9b33d",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/navbar-heka.sppkg"
+  }
+}

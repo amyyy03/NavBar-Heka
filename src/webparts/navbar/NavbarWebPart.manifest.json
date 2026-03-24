@@ -1,0 +1,62 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "5e4ecc33-946a-4e13-8f61-1edf7cebb294",
+  "alias": "NavbarWebPart",
+  "componentType": "WebPart",
+
+  "version": "*",
+  "manifestVersion": 2,
+
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart", "TeamsPersonalApp", "TeamsTab", "SharePointFullPage"],
+  "supportsThemeVariants": true,
+
+  "preconfiguredEntries": [{
+    "groupId": "5c03119e-3074-46fd-976b-c60198311f70", 
+    "group": { "default": "Advanced" },
+    "title": { "default": "Navbar" },
+    "description": { "default": "Navbar description" },
+    "officeFabricIconFontName": "Page",
+    "properties": {
+  "description": "Navbar",
+
+  "nosMisionUrl": "https://hekacomec.sharepoint.com",
+  "nosVisionUrl": "https://hekacomec.sharepoint.com",
+  "nosEstrategiaUrl": "https://hekacomec.sharepoint.com",
+  "nosCulturaUrl": "https://hekacomec.sharepoint.com/:i:/g/EcncAempy0BLrkemiu0E-oIBVTBv6haKHCnf0o25iWmHZA?e=odZKb8",
+
+  "benSeguroUrl": "https://hekacomec.sharepoint.com/SitePages/SeguroMedico.aspx",
+  "benAlianzasUrl": "https://hekacomec.sharepoint.com/SitePages/SeguroMedico.aspx",
+  "benConveniosUrl": "https://hekacomec.sharepoint.com/SitePages/Convenios.aspx",
+  "benPlanTelUrl": "https://hekacomec.sharepoint.com/SitePages/En-Proces.aspx",
+  "benPlanCarreraUrl": "https://hekacomec.sharepoint.com/SitePages/PlanCarrera.aspx",
+
+  "ppReglamentoUrl": "https://hekacomec.sharepoint.com/SitePages/En-Proces.aspx",
+  "ppConductaUrl": "https://hekacomec.sharepoint.com/:b:/g/EVkM_IOvJSFOiPzAgbGrVFUBKJRBrC7KoQJKtfHI7raZOw?e=x7dv7B",
+  "ppInduccionUrl": "https://hekacomec.sharepoint.com/:b:/g/EeSAwvvBHVFOhc91lY79iLYBh4ozekGqK0KIQ7iMO4Puew?e=1u6jsy",
+  "ppVacacionesUrl": "https://hekacomec.sharepoint.com/:b:/g/EcsfFTa6Pz1GqnP4CTDYnw8BMCOcoPt-35O6SfaY1hF8HQ?e=1SFgcG",
+  "ppReembolsosUrl": "https://hekacomec.sharepoint.com/:b:/g/EcBfil8LqPZOu3D-VpyYVtABU-g6QndUSarnQUbv46qxHQ?e=Y5TsyV",
+  "ppCajaChicaUrl": "https://hekacomec.sharepoint.com/:b:/g/EfnwgxYg4yhMvUukg1t9D38BaCKP4Ahr-NLQsW1t463_Tg?e=ecL4w0",
+  "ppProveedoresUrl": "https://hekacomec.sharepoint.com/:b:/g/ERrzvFl9waBNncjHkjBY9w4B-3yzHfSDvIAb1ajkP4J0oQ?e=PtP2lD",
+  "ppSegInfoUrl": "https://hekacomec.sharepoint.com/:b:/g/Ec4XQApclZxDp2rv65iMDOcB-Ap14VhST9d_1tShEU1FxQ?e=HuTnec",
+
+  "comNoticiasUrl": "",
+  "comBoletinesArtUrl": "https://hekacomec.sharepoint.com/SitePages/ComunicacionInterna.aspx",
+  "comBoletinesPrensaUrl": "https://hekacomec.sharepoint.com/SitePages/BoletinesPrensa.aspx",
+  "comInternasUrl": "https://hekacomec.sharepoint.com/SitePages/En-Proces.aspx",
+  "comCumpleanosUrl": "https://hekacomec.sharepoint.com/SitePages/Cumpleanieros.aspx",
+  "comPlanMensualUrl": "https://hekacomec.sharepoint.com/SitePages/En-Proces.aspx",
+  "comFeriadosUrl": "https://www.turismo.gob.ec/wp-content/uploads/2023/12/CALENDARIO-FERIADOS-2023-2025-06-12-2022-.pdf",
+
+  "msRolPagoUrl": "https://hekacomec.sharepoint.com/Rol%20de%20Pago/Forms/AllItems.aspx",
+  "msCertificadosUrl": "https://forms.office.com/r/mh9gzEeu33?origin=lprLink",
+  "msPermisosUrl": "https://forms.office.com/r/Ps13xvWTA8?origin=lprLink",
+  "msLiquidacionesAsociadosUrl": "https://hekacomec.sharepoint.com/Rol%20de%20Pago/Forms/AllItems.aspx",
+  "msLiquidacionesSociosUrl": "https://hekacomec.sharepoint.com/Rol%20de%20Pago/Forms/AllItems.aspx",
+
+  "repCarteraUrl": "https://hekacomec.sharepoint.com/SitePages/En-Proces.aspx",
+  "repLiquidacionesUrl": "https://hekacomec.sharepoint.com/SitePages/En-Proces.aspx"
+}
+
+  }]
+}
